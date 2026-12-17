@@ -1,0 +1,6 @@
+{
+  "name": "YOUTUBER SIMULATOR 2026",
+  "description": "Das interaktive YouTube-Tycoon-Browsergame auf Deutsch: Produziere virale Videos, reagiere auf Zuschauer-Kommentare, baue dein Studio-Setup aus und schalte Silber-, Gold- und Diamant-Play-Buttons frei.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
